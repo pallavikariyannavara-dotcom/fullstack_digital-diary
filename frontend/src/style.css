@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #fff8f5;
+    color: #51434b;
+}
+
+/* LOGIN AND REGISTER */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #fce4ec, #ede7f6);
+}
+
+.auth-card {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 10px 35px #b69da533;
+}
+
+.auth-card h1 {
+    color: #9b668b;
+    margin-bottom: 12px;
+}
+
+.auth-card p {
+    margin: 15px 0;
+    color: #8e7b85;
+}
+
+.auth-card input,
+.write-card input,
+.write-card textarea,
+.write-card select {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #ead6e2;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    background: #fffafd;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #bd88ae;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 22px;
+    background: #bd88ae;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover,
+.write-btn:hover {
+    background: #96658e;
+}
+
+.auth-card button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.auth-card a {
+    color: #ad6b9b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    box-shadow: 0 3px 12px #0000000a;
+}
+
+.navbar h2 {
+    color: #a56c94;
+}
+
+.welcome {
+    margin: 40px auto;
+    padding: 45px;
+    max-width: 1100px;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #f6dce9, #e9e1f6);
+}
+
+.welcome h1 {
+    color: #79576e;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    margin-bottom: 25px;
+}
+
+.write-btn {
+    display: inline-block;
+    background: #ad79a0;
+    color: white;
+    padding: 13px 20px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.entries {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.entries h2 {
+    margin-bottom: 25px;
+}
+
+.entry-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+            minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.entry-card {
+    background: white;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 5px 20px #0000000b;
+    overflow-wrap: anywhere;
+}
+
+.entry-card h3 {
+    color: #9b668b;
+    margin: 15px 0 8px;
+}
+
+.entry-card small {
+    color: #a99aa2;
+}
+
+.entry-card p {
+    margin-top: 15px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+.entry-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* WRITE DIARY */
+
+.write-page {
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #fce4ec, #f5efff);
+}
+
+.write-card {
+    background: white;
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px #0000000d;
+}
+
+.write-card h1 {
+    color: #a56c94;
+    margin-bottom: 12px;
+}
+
+.write-card p {
+    margin-bottom: 20px;
+    color: #897982;
+}
+
+.write-card label {
+    display: block;
+    margin-top: 15px;
+}
+
+.write-card textarea {
+    resize: vertical;
+    line-height: 1.8;
+}
+
+.write-card button {
+    margin: 10px 8px 0 0;
+}
+
+.back-btn {
+    background: #a69aab;
+}
+
+.error {
+    color: #d33b5c;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .auth-card {
+        padding: 25px;
+    }
+
+    .welcome {
+        margin: 20px;
+        padding: 25px;
+    }
+
+    .welcome h1 {
+        font-size: 25px;
+    }
+
+    .write-card {
+        padding: 22px;
+    }
+
+    .navbar {
+        padding: 18px;
+    }
+}
